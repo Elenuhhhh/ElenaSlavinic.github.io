@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Podravka | Uvijek sa srcem </title>
+</head>
+
+<body>
+    <div class="Gornja traka">
+        <div class="odabir-teme">
+            <span>Tema:</span>
+            <button type="button" onclick="postaviTemu('light')">Svijetla</button>
+            <button type="button" onclick="postaviTemu('dark')">Tamna</button>
+        </div>
+    </div>
+    <header class="glavno-zaglavlje">
+        <div class="navigacija-okvir">
+            <a href="#" class="logo">
+                <span class="logo-srce"></span>PODRAVKA
+            </a>
+
+            <nav>
+                <ul class="glavni-izbornik">
+                    <li><a href="#o-nama">O nama</a></li>
+                    <li><a href="#brendovi">Naši brendovi</a></li>
+                    <li><a href="#o-nama">Održivosti</a></li>
+                    <li><a href="#o-nama">Kontakt</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero-sekcija">
+        <div class="kontejner">
+            <h1>Uvijek sa srcem</h1>
+            <p>Prehrambena i farmaceutska kompanija koja stvara visokokvalitetne proizode postujući načela održivog
+                razvoja i vrinući o zajednici</p>
+            <a href="#brendovi" class="bijeli-gumb">Istraži naše proizvode</a>
+        </div>
+    </section>
+
+    <!--O nama-->
+
+    <section id="o-nama" class="sekcija">
+        <div class="kontejner">
+            <div class="naslov">
+                <h2>O kompaniji</h2>
+
+                <p>Tradicija, inovativnost i povjerenje potrošala diljem svijeta već više od sedam desetljeća</p>
+            </div>
+            <div class="o-nama-mreza">
+                <div class="o-nama tekst">
+                    <h3>Dva stupa poslovanja: Prehrana i Farmaceutika</h3>
+
+                    <p>Podravka sa sjedištem u Koprivnici jedna je od vodećih kompanija u regiki Jugoistočne, Srednje i
+                        Istočne Europe. Naši proizvodi prisutni su u više od 60 zemalja svijeta</p>
+
+                    <p>Kroz stalna ulaganja u istraživanje, razvoj i modernizaciju proizvodnih pogona, svakodnevno
+                        donosimo provjerenu kvalitetu na stolove milijuna obitelji</p>
+
+                </div>
+
+                <div class="statistika-mreza">
+                    <div class="statistika-kartica">
+                        <span class="statistika-broj">75+</span>
+                        <span>Godina tradicije</span>
+                    </div>
+                    <div class="statistika-kartica">
+                        <span class="statistika-broj">60+</span>
+                        <span>Tržišta diljem svijeta</span>
+                    </div>
+                    <div class="statistika-kartica">
+                        <span class="statistika-broj">1000+</span>
+                        <span>Različitih proizvoda</span>
+                    </div>
+                </div>
+            </div>
+    </section>
+    <!--Brendovi-->
+    <section id="brendovi" class="sekcija">
+        <div class="kontejner">
+            <div class="naslov">
+                <h2>Naši brendovi</h2>
+                <p>Odaberite kategoriju kako biste pregledali najpoznatije proizvode iz našeg asortimana</p>
+
+            </div>
+
+            <div class="filter-gumbi">
+                <button type="button" class="filter-gumb-aktivni" onclick="filtrirajProizvode('svi',this)">Svi
+                    brendovi</button>
+                <button type="button" class="filter-gumb"
+                    onclick="filtrirajProizvode('kulinarstvo',this)">Kulinarstvo</button>
+                <button type="button" class="filter-gumb" onclick="filtrirajProizvode('slatko',this)">Slatko i
+                    doručak</button>
+                <button type="button" class="filter-gumb"
+                    onclick="filtrirajProizvode('farmaceutika',this)">Farmaceutika</button>
+            </div>
+
+            <div class="proizvodi-mreza" id="lista-proizvoda">
+                <div class="proizvod-kartica" data-kategorija="kulinarstvo">
+                    <span class="oznaka-kategorije">Kulinarstvo</span>
+                    <h3>Vegeta</h3>
+                    <p>Najpoznatiji univerzalni dodatak jelima u regiji i jedan od najjačih hrvatskih izvoznih brendova
+                        u svijetu.</p>
+                </div>
+                <div class="proizvod-kartica" data-kategorija="slatko">
+                    <span class="oznaka-kategorije">Slatko i doručak</span>
+                    <h3>Lino Lada</h3>
+                    <p>Krem namazi vrhunske kvalitete od lješnjaka i lijeka oji su omiljeni među svim generacijama.</p>
+                </div>
+                <div class="proizvod-kartica" data-kategorija="kulinarstvo">
+                    <span class="oznaka-kategorije">Kulinarstvo</span>
+                    <h3>Podravka juhe</h3>
+                    <p>Bistre i krem juhe pripremljene po provjerenim recepturama koje donose toplinu doma u svakom
+                        tanjuru.</p>
+                </div>
+                <div class="proizvod-kartica" data-kategorija="farmaceutika">
+                    <span class="oznaka-kategorije">Farmaceutika</span>
+                    <h3>Belupo</h3>
+                    <p>Jedna od vodećih farmaceutskih kompanija koja brine o zdravlju ljudi kroz inovativna lijekove i
+                        dodtke prehrani</p>
+                </div>
+            </div>
+    </section>
+    <section id="odrzivost" class="sekcija">
+        <div class="kontejner">
+            <div class="naslov">
+                <h2>Održivost</h2>
+                <p>Odgovorno poslovanje temelj je našeg dugoročnog uspjeha i brige za buduće generacije.</p>
+            </div>
+
+            <div class="vrijednost-mreza">
+                <div class="vrijednost-kartica">
+                    <h3>Čist okoliš</h3>
+                    <p>Kontinuirano smanjujemo emisije staklenačkih plinova, ulažemo u solarnu energiji i optimiziramo
+                        potrošnju vode u proizvodnji</p>
+                </div>
+            </div>
+    </section>
+</body>
+
+</html>
