@@ -15,6 +15,7 @@
             <button type="button" onclick="postaviTemu('dark')">Tamna</button>
         </div>
     </div>
+    <!--Header-->
     <header class="glavno-zaglavlje">
         <div class="navigacija-okvir">
             <a href="#" class="logo">
@@ -124,6 +125,7 @@
                 </div>
             </div>
     </section>
+    <!--Održivost-->
     <section id="odrzivost" class="sekcija">
         <div class="kontejner">
             <div class="naslov">
@@ -137,8 +139,88 @@
                     <p>Kontinuirano smanjujemo emisije staklenačkih plinova, ulažemo u solarnu energiji i optimiziramo
                         potrošnju vode u proizvodnji</p>
                 </div>
+
+                <div class="vrijednost-stavka">
+                    <h3>Zdrava prehrana</h3>
+                    <p>Razvijamo proizvode sa smanjenim udjelom soli i šećera te obogaćene vlaknima i vitaminima za
+                        uravntežen životni stil</p>
+                </div>
+
+                <div class="vrijednost-stavka">
+                    <h3>Podrrška zajednici</h3>
+                    <p>Aktivno podupiremo lokalne poljoprivrednike, sport, kulturi i humanitarne projekte diljem
+                        Hrvatske</p>
+                </div>
             </div>
     </section>
+    <!--Kontakt-->
+    <section id="kontakt" class="sekticja">
+        <div class="kontejner">
+            <div class="naslov-sekcije">
+                <h2>Kontaktirajte nas</h2>
+                <p>Imate pitanje vezano uz naše proizvode ili poslovanje? Pošaljite nam poruku?</p>
+
+            </div>
+
+            <div class="kontakt-okvir">
+                <form id="kontakt-forma" onsubmit="pošaljiPoruku(event)">
+                    <div class="forma-grupa">
+                        <label for="ime">Ime i prezime</label>
+                        <input type="text" id="ime" required placeholder="Unesite svoje ime i prezime">
+
+                    </div>
+
+                    <div class="forma-grupa">
+                        <label for="email">E-mail adresa</label>
+                        <input type="email" id="email" required placeholder="primjer@gmail.com">
+                    </div>
+
+                    <div class="forma-grupa">
+                        <label for="poruka">Vaša poruka</label>
+                        <textarea id="poruka" rows="4" required placeholder="Napišite svoj upit ovdje..."></textarea>
+                    </div>
+
+                    <button type="submit" class="gumb-crveni">Pošalji poruku</button>
+                    <div id="status-poruke" class="poruka-uspjeha">Hvala! Vaša poruka he uspješno poslana.</div>
+                </form>
+            </div>
+        </div>
+    </section>
+    <!--Footer-->
+    <footer class="footer">
+        <div class="kontejner">
+            <div class="footer-mreza">
+                <div>
+                    <h4>PODRAVKA d.d.</h4>
+                    <p>Ante Starčevića 32, 48000 Koprivnica, Hrvatska</p>
+                    <p>Telefon: +385 48 651 144</p>
+                </div>
+
+                <div>
+                    <h4>Poveznice</h4>
+                    <ul>
+                        <li><a href="#o-nama">O nama</a></li>
+                        <li><a href="#brendovi">Naši brendovi</a></li>
+                        <li><a href="#održivost">Održivost</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div>
+                <h4>Pratite nas</h4>
+                <ul>
+                    <li><a
+                            href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fpodravkagrupa.com%2Fhr%2Fmediji%2F">LinkedIn</a>
+                    </li>
+                    <li><a
+                            href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpodravkagrupa.com%2Fhr%2Fmediji%2F">Facebook</a>
+                    </li>
+                    <li><a href="https://x.com/intent/tweet?url=https%3A%2F%2Fpodravkagrupa.com%2Fhr%2Fmediji%2F">X</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </footer>
 </body>
 
 </html>
